@@ -8,7 +8,7 @@ idk what to write here...
 ## Advanced help
 You may be here because of this tricky command:
 ```
-advhelp
+helpadv
 ```
 so here is the advanced help:
 
